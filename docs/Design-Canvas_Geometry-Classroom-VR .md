@@ -25,16 +25,9 @@
 
 ## D | Design da experiência - três estações VR
 
-| Estação 1 - Identificação | Estação 2 - Classificação |
-| ------------------------- | ------------------------- |
-
-| Desafio: reconhecer sólidos pelas suas características.
-Interação: aproximar-se, apontar e selecionar.
-Feedback: instruções por proximidade; texto, cor e som de resposta; partículas e rotação no sucesso.
-Ações associadas: A1 e A2. | Desafio: distinguir faces planas e superfícies curvas.
-Interação: aproximar-se, agarrar e posicionar.
-Feedback: instruções por proximidade; texto, cor e som de resposta.
-Ações associadas: A3 e A4. |
+| Estação 1 - Identificação                                                                                                                                                                                                              | Estação 2 - Classificação                                                                                                                                                                            |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Desafio: reconhecer sólidos pelas suas características. Interação: aproximar-se, apontar e selecionar. Feedback: instruções por proximidade; texto, cor e som de resposta; partículas e rotação no sucesso. Ações associadas: A1 e A2. | Desafio: distinguir faces planas e superfícies curvas. Interação: aproximar-se, agarrar e posicionar. Feedback: instruções por proximidade; texto, cor e som de resposta. Ações associadas: A3 e A4. |
 
 ## E | Verificação da aprendizagem
 
